@@ -28,10 +28,16 @@ The zip is a normal Source.Python install for `cstrike`, with two changes for Wi
 
 ## Install
 
+The zip is pre-packaged so that its contents drop straight into the server root.
+
 1. Install Metamod:Source and confirm the server starts.
-2. Download the release zip and extract it into the server's `cstrike` folder, so you get `cstrike\addons\source-python` and the matching `.vdf` file in `cstrike\addons`.
-3. Confirm `api-ms-win-core-path-l1-1-0.dll` sits next to `srcds.exe` (the server root, for example `C:\cssserver`). If your zip layout puts it elsewhere, move it there.
-4. Confirm `python313.dll` is in `cstrike\addons\source-python\Python3\plat-win`.
+2. Download `Source.Python.-.Windows.7.zip` from the [release](../../releases) and extract it.
+3. Open the extracted `Source Python - Windows 7` folder and copy **everything inside it** into your server root, the folder that contains `srcds.exe` (for example `C:\cssserver`). Merge folders if asked.
+4. Check that these ended up in the right places:
+   - `api-ms-win-core-path-l1-1-0.dll` in the server root, next to `srcds.exe`
+   - `cstrike\addons\source-python.dll` and `cstrike\addons\source-python.vdf`
+   - `cstrike\addons\source-python\bin\core.dll`
+   - `cstrike\addons\source-python\Python3\plat-win\python313.dll`
 5. Start the server. The console should show `[Source.Python] Loaded successfully.`
 6. Join the server to check that it doesn't crash.
 
